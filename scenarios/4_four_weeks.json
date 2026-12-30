@@ -1,0 +1,33 @@
+{
+  "title": "Changes during four weeks",
+  "first_day": "2027-02-01",
+  "number_of_days": 28,
+  "shifts": "day, night",
+  "doctors": {
+    "Adam": "",
+    "Barbora": "",
+    "Cyril": "",
+    "David": "",
+    "Eva": "",
+    "Filip": "",
+    "Gabriela": "",
+    "Hana": "",
+    "Ivan": "",
+    "Jana": ""
+  },
+  "rules": [
+    {"rule": "team", "shifts": "day", "days": "weekday", "exactly": 3},
+    {"rule": "team", "shifts": "day", "days": "weekend", "exactly": 2},
+    {"rule": "team", "shifts": "night", "exactly": 2},
+    {"rule": "unavailable", "doctors": "Adam", "days": "week2", "note": "Adam has a holiday in the second week"},
+    {"rule": "unavailable", "doctors": "Barbora", "days": "Mon", "except": "22", "note": "Barbora works only on the last Monday"},
+    {"rule": "unavailable", "doctors": "Cyril", "shifts": "night", "days": "week1, week2"},
+    {"rule": "limit", "doctors": "David", "maximum": 8, "note": "David works part-time"},
+    {"rule": "team", "doctors": "Eva, Filip", "maximum": 1, "days": "weekday", "note": "Eva and Filip together only at weekends"},
+    {"rule": "limit", "doctors": "Gabriela", "count": "days", "maximum": 3, "per": "4 days", "note": "Gabriela works at most three days in a row"},
+    {"rule": "limit", "doctors": "Hana", "shifts": "day", "minimum": 1, "per": "week"},
+    {"rule": "prefers", "doctors": "Ivan", "shifts": "night"},
+    {"rule": "prefers", "doctors": "Jana", "shifts": "day"},
+    {"rule": "limit", "maximum": 1, "per": "day", "note": "Nobody works twice in one day"}
+  ]
+}

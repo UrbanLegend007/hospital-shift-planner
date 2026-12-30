@@ -1,0 +1,29 @@
+{
+  "title": "Template with an example of every rule",
+  "first_day": "2027-01-04",
+  "number_of_days": 7,
+  "shifts": "day, night",
+  "doctors": {
+    "Adam": "surgery",
+    "Barbora": "surgery",
+    "Cyril": "surgery, intensive care",
+    "David": "",
+    "Eva": "",
+    "Filip": ""
+  },
+  "rules": [
+    {"rule": "team", "exactly": 2, "note": "Two doctors on every shift"},
+    {"rule": "team", "doctors": "surgery", "minimum": 1, "note": "At least one surgeon on every shift"},
+    {"rule": "team", "doctors": "David, Eva", "maximum": 1, "note": "David and Eva never work together"},
+    {"rule": "only_with", "doctors": "Filip", "partners": "Adam, Cyril", "note": "Filip works only with Adam or Cyril"},
+    {"rule": "unavailable", "doctors": "Adam", "days": "Mon, Wed", "note": "Adam cannot work on Monday and Wednesday"},
+    {"rule": "unavailable", "doctors": "Eva", "shifts": "night", "days": "weekend", "note": "Eva has no nights at weekends"},
+    {"rule": "limit", "maximum": 1, "per": "day", "note": "At most one shift a day"},
+    {"rule": "limit", "doctors": "David", "minimum": 2, "maximum": 5, "per": "week", "note": "David works 2 to 5 shifts a week"},
+    {"rule": "limit", "doctors": "Barbora", "shifts": "night", "maximum": 1, "per": "2 days", "note": "Barbora never has two nights in a row"},
+    {"rule": "limit", "count": "days", "maximum": 5, "per": "6 days", "note": "At most five working days in a row"},
+    {"rule": "rest", "after": "night", "forbidden": "day", "next_days": 1, "note": "No day shift right after a night shift"},
+    {"rule": "prefers", "doctors": "Cyril", "shifts": "night", "note": "Cyril likes nights (only a wish)"},
+    {"rule": "avoids", "doctors": "Eva", "days": "weekend", "note": "Eva does not like weekends (only a wish)"}
+  ]
+}

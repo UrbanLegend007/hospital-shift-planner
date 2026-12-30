@@ -1,0 +1,20 @@
+{
+  "title": "Staff shortage",
+  "first_day": "2027-01-04",
+  "number_of_days": 7,
+  "shifts": "day, night",
+  "doctors": {
+    "Adam": "",
+    "Barbora": "",
+    "Cyril": "",
+    "David": "",
+    "Eva": "",
+    "Filip": ""
+  },
+  "rules": [
+    {"rule": "team", "exactly": 2},
+    {"rule": "unavailable", "doctors": "Adam, Barbora, Cyril", "days": "Fri", "note": "Conference on Friday"},
+    {"rule": "unavailable", "doctors": "David", "days": "Fri", "note": "David has a holiday on Friday"},
+    {"rule": "limit", "maximum": 1, "per": "day", "note": "Nobody works twice in one day"}
+  ]
+}

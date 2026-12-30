@@ -1,0 +1,23 @@
+{
+  "title": "Availability of individual doctors",
+  "first_day": "2027-01-04",
+  "number_of_days": 7,
+  "shifts": "day, night",
+  "doctors": {
+    "Adam": "",
+    "Barbora": "",
+    "Cyril": "",
+    "David": "",
+    "Eva": ""
+  },
+  "rules": [
+    {"rule": "team", "exactly": 1},
+    {"rule": "unavailable", "doctors": "Adam", "days": "Mon, Wed"},
+    {"rule": "unavailable", "doctors": "Barbora", "days": "weekend"},
+    {"rule": "unavailable", "doctors": "Cyril", "shifts": "day", "note": "Cyril works only at night"},
+    {"rule": "limit", "doctors": "David", "minimum": 2, "per": "week"},
+    {"rule": "limit", "doctors": "Eva", "maximum": 3, "per": "week"},
+    {"rule": "limit", "maximum": 1, "per": "day", "note": "Nobody works twice in one day"},
+    {"rule": "rest", "after": "night", "forbidden": "day", "note": "No day shift right after a night shift"}
+  ]
+}

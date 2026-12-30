@@ -1,0 +1,7 @@
+{
+  "scenario": "scenarios/1_two_doctors.json",
+  "mode": "ALL",
+  "workers": 0,
+  "tasks_per_worker": 32,
+  "saved_schedules": 200
+}

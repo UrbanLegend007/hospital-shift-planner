@@ -1,0 +1,27 @@
+{
+  "title": "Qualifications and relations between doctors",
+  "first_day": "2027-01-04",
+  "number_of_days": 7,
+  "shifts": "day, night",
+  "doctors": {
+    "Adam": "surgery",
+    "Barbora": "surgery",
+    "Cyril": "surgery",
+    "David": "",
+    "Eva": "",
+    "Filip": "",
+    "Gabriela": "surgery, intensive care",
+    "Hana": "anaesthesiology"
+  },
+  "rules": [
+    {"rule": "team", "exactly": 2},
+    {"rule": "team", "doctors": "surgery", "minimum": 1, "note": "At least one surgeon on every shift"},
+    {"rule": "limit", "maximum": 1, "per": "day", "note": "Nobody works twice in one day"},
+    {"rule": "only_with", "doctors": "David", "partners": "Adam, Gabriela"},
+    {"rule": "team", "doctors": "Barbora, Cyril", "maximum": 1, "note": "Barbora and Cyril never work together"},
+    {"rule": "unavailable", "doctors": "Eva", "days": "Tue, Thu"},
+    {"rule": "unavailable", "doctors": "Filip", "days": "weekend"},
+    {"rule": "limit", "doctors": "Gabriela", "shifts": "night", "maximum": 1, "per": "2 days", "note": "Gabriela never has two nights in a row"},
+    {"rule": "unavailable", "doctors": "Hana", "shifts": "night"}
+  ]
+}

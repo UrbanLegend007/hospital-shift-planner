@@ -1,0 +1,14 @@
+{
+  "title": "Two doctors, two days",
+  "first_day": "2027-01-04",
+  "number_of_days": 2,
+  "shifts": "day, night",
+  "doctors": {
+    "Adam": "",
+    "Barbora": ""
+  },
+  "rules": [
+    {"rule": "team", "exactly": 1},
+    {"rule": "limit", "maximum": 1, "per": "day", "note": "Nobody works twice in one day"}
+  ]
+}
